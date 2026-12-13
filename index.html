@@ -18,7 +18,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="/img/betty-facial-800.jpg" imagesrcset="/img/betty-facial-800.jpg 800w, /img/betty-facial-1600.jpg 1597w" imagesizes="(min-width: 1024px) 56vw, 100vw">
+<link rel="preload" as="image" type="image/webp" href="/img/facial-treatment-800.webp" imagesrcset="/img/facial-treatment-480.webp 480w, /img/facial-treatment-800.webp 800w, /img/facial-treatment-1024.webp 1024w" imagesizes="(min-width: 1200px) 558px, (min-width: 1024px) calc((100vw - 136px) * 0.524), (min-width: 640px) calc(100vw - 64px), (min-width: 360px) calc(100vw - 40px), calc(100vw - 32px)">
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/nav.css">
 <script src="/nav.js" defer></script>
@@ -58,7 +58,10 @@
 <section class="hero" id="hero">
   <div class="wrap hero-in">
     <div class="hero-photo rise">
-      <img src="/img/betty-facial-800.jpg" srcset="/img/betty-facial-800.jpg 800w, /img/betty-facial-1600.jpg 1597w" sizes="(min-width: 1024px) 56vw, 100vw" width="1597" height="959" alt="Betty Román smiling beside a client during a facial in her Cary treatment room" fetchpriority="high">
+      <picture>
+        <source type="image/webp" srcset="/img/facial-treatment-480.webp 480w, /img/facial-treatment-800.webp 800w, /img/facial-treatment-1024.webp 1024w" sizes="(min-width: 1200px) 558px, (min-width: 1024px) calc((100vw - 136px) * 0.524), (min-width: 640px) calc(100vw - 64px), (min-width: 360px) calc(100vw - 40px), calc(100vw - 32px)">
+        <img src="/img/facial-treatment-1024.jpg" width="1024" height="576" alt="Esthetician massaging a client’s face during a facial treatment" fetchpriority="high">
+      </picture>
     </div>
     <div class="hero-copy rise rise-2">
       <h1>Facials in Cary, NC by Betty Román, chosen for your skin.</h1>
